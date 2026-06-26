@@ -1,0 +1,2 @@
+> \[!CAUTION\]
+> This is a fork of <repository name> for preparing contributions by ECMWF before pushing them to the upstream repo. ECMWF aims to synchronise this repo regularly with the upstream repo. Please go to the original repo linked below for further information about <repository name>.
